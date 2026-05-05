@@ -3,3 +3,4 @@
 - 2026-04-01: Skimmed the project layout after a short break and listed the next small tasks.
 - 2026-04-06: Quick skim of the recent work to make sure the notes are still accurate.
 - 2026-04-28: Noted that a short example would help explain the main entry point.
+- 2026-05-05: Light session: read through the code paths I touched last time.
