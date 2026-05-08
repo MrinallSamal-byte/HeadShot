@@ -5,3 +5,4 @@
 - 2026-04-28: Noted that a short example would help explain the main entry point.
 - 2026-05-05: Light session: read through the code paths I touched last time.
 - 2026-05-06: Jotted down one edge case worth checking when there is time.
+- 2026-05-08: Noted a couple of comments that could be worded better later.
