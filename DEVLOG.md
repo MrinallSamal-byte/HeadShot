@@ -8,3 +8,4 @@
 - 2026-05-08: Noted a couple of comments that could be worded better later.
 - 2026-05-09: Spent a moment listing what to verify before the next release.
 - 2026-05-18: Summarised what is in this repo for my own future reference.
+- 2026-05-20: Looked at the file structure again and wrote down a simpler way to describe it.
