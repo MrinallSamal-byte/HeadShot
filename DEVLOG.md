@@ -9,3 +9,4 @@
 - 2026-05-09: Spent a moment listing what to verify before the next release.
 - 2026-05-18: Summarised what is in this repo for my own future reference.
 - 2026-05-20: Looked at the file structure again and wrote down a simpler way to describe it.
+- 2026-05-23: Jotted down two follow-up questions about the current structure.
