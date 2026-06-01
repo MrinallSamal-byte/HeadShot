@@ -11,3 +11,4 @@
 - 2026-05-20: Looked at the file structure again and wrote down a simpler way to describe it.
 - 2026-05-23: Jotted down two follow-up questions about the current structure.
 - 2026-05-25: Double-checked a few assumptions in the docs and left a note to verify them.
+- 2026-06-01: Followed up on a small question from earlier and noted the answer.
