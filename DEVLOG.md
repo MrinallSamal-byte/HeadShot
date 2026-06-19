@@ -12,3 +12,4 @@
 - 2026-05-23: Jotted down two follow-up questions about the current structure.
 - 2026-05-25: Double-checked a few assumptions in the docs and left a note to verify them.
 - 2026-06-01: Followed up on a small question from earlier and noted the answer.
+- 2026-06-19: Quick pass over open items; moved the small doc improvements to the top of the list.
