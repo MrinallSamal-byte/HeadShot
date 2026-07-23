@@ -14,3 +14,4 @@
 - 2026-06-01: Followed up on a small question from earlier and noted the answer.
 - 2026-06-19: Quick pass over open items; moved the small doc improvements to the top of the list.
 - 2026-12-31: confirmed everything reads cleanly for a fresh reader.
+- 2026-07-23: Checked for leftover placeholders in the notes and flagged two for later.
