@@ -16,3 +16,4 @@
 - 2026-12-31: confirmed everything reads cleanly for a fresh reader.
 - 2026-07-23: Checked for leftover placeholders in the notes and flagged two for later.
 - 2026-09-13: Read through the older notes and merged the duplicates.
+- 2026-10-26: Checked the wording of a few headings; noted one to shorten.
